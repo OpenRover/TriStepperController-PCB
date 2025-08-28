@@ -12,6 +12,9 @@ Thumbs.db
 Gerber/
 output/
 
+# Runtime lock files
+*.lck
+
 # Temporary files
 *.000
 *.bak
